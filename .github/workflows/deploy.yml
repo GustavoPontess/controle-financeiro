@@ -107,7 +107,7 @@ jobs:
         if: inputs.acao != 'rollback'
 
       # Expõe o cache do Actions pro buildx do Kamal (builder.cache type gha).
-      - uses: crazy-max/ghaction-github-runtime@04d248b84655b509d8c44dc1d6f990c879747487 # v4.0.0
+      - uses: crazy-max/ghaction-github-runtime@878d8b7a6623bf7103d29f99dc61bf060c1253a5 # v4.1.0
         if: inputs.acao != 'rollback'
 
       # Segredos só por env: (o .kamal/secrets lê daqui). KAMAL_REGISTRY_PASSWORD = token do job (GHCR).
